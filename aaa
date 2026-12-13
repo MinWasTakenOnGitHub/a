@@ -39807,9 +39807,9 @@ WaypointConnections = {
 local nodeNetworkPFFormat = {}
 
 for k, n in next, Waypoints do
-	nodeNetWorkPFFormat[k] = {p = n[1], n = {}}
+	nodeNetworkPFFormat[k] = {p = n[1], n = {}}
 	for i in next, WaypointConnections[k] do
-		table.insert(nodeNetWorkPFFormat[k].n, i)
+		table.insert(nodeNetworkPFFormat[k].n, i)
 	end
 end
 
